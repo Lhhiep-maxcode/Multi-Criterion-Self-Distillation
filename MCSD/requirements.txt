@@ -1,0 +1,8 @@
+accelerate>=0.30.0
+bitsandbytes>=0.43.0
+openai>=1.0.0
+peft>=0.11.0
+tensorboard>=2.16.0
+torch>=2.2.0
+tqdm>=4.66.0
+transformers>=4.51.0

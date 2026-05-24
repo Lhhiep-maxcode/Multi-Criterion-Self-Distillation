@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mcsd"
+version = "0.1.0"
+description = "Multi-criteria self-distillation via multi-feedback."
+requires-python = ">=3.10"
+dependencies = [
+  "accelerate>=0.30.0",
+  "bitsandbytes>=0.43.0",
+  "openai>=1.0.0",
+  "peft>=0.11.0",
+  "tensorboard>=2.16.0",
+  "torch>=2.2.0",
+  "tqdm>=4.66.0",
+  "transformers>=4.51.0",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]
